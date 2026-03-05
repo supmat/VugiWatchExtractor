@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 2
+names: ['case', 'dial']
+
+roboflow:
+  workspace: watch-09w9e
+  project: watch-configurator
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/watch-09w9e/watch-configurator/dataset/2
